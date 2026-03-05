@@ -1,0 +1,19 @@
+require("./panel.js");
+
+const express = require("express");
+const app = express();
+const port = 3000;
+
+app.get("/", (req, res) => {
+
+res.send(`
+<h1>ᴅᴏʟᴀʀ ʙᴏᴛ PANEL</h1>
+<p>Bot działa poprawnie</p>
+<p>Status: ONLINE</p>
+`);
+
+});
+
+app.listen(port, () => {
+console.log("Panel WWW działa na porcie " + port);
+});

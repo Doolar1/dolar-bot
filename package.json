@@ -1,0 +1,13 @@
+{
+  "name": "dolar-bot",
+  "version": "1.0.0",
+  "description": "ᴅᴏʟᴀʀ ʙᴏᴛ – bot community z ekonomią",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "express": "^5.2.1"
+  }
+}
